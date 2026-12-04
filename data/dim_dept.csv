@@ -1,0 +1,7 @@
+﻿dept_id,dept_name,center_type
+D01,华东大区,revenue_center
+D02,华南大区,revenue_center
+D03,北区大区,revenue_center
+D04,线上事业部,revenue_center
+D05,供应链中心,cost_center
+D06,总部职能部门,expense_center

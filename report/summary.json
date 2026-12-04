@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-04 22:27",
+  "rows": 1440,
+  "depts": 6,
+  "months": 12,
+  "pairs": 168,
+  "hits": 29,
+  "revenue_sum": 32679.33,
+  "cm_sum": 17597.36,
+  "cm_rate": 0.5385,
+  "cp_sum": 11927.93,
+  "rev_var": 5.61,
+  "rev_price": -326.26,
+  "rev_vol": 213.58,
+  "rev_mix": 118.32,
+  "rev_res": 0.0,
+  "cost_var": 270.25,
+  "cost_price": 213.5,
+  "cost_eff": -40.06,
+  "cost_vol": 96.79,
+  "cost_res": 0.0
+}
